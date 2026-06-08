@@ -1,0 +1,22 @@
+# MIMIC-III data files — restricted under PhysioNet Data Use Agreement
+# Do NOT redistribute. Users must complete PhysioNet credentialing and
+# download these themselves from https://physionet.org/content/mimiciii-demo/1.4/
+ADMISSIONS.csv
+PATIENTS.csv
+DIAGNOSES_ICD.csv
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
